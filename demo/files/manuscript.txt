@@ -1,0 +1,7 @@
+A Stopping Rule for Iterated Averages
+Lena Rowan (1), Mira River (1, 2; corresponding)
+1 Example University
+2 Example Institute
+Abstract. We illustrate a stopping rule for repeated averaging using a synthetic sequence.
+Funding. River Example Foundation, award DEMO-042 to Lena Rowan.
+Conflicts of interest. None.

@@ -1,0 +1,94 @@
+{
+  "portal_status": "Draft — preview checked; awaiting author",
+  "surfaces": {
+    "manuscript": {
+      "title": "A Stopping Rule for Iterated Averages",
+      "abstract": "We illustrate a stopping rule for repeated averaging using a synthetic sequence.",
+      "authors": [
+        {
+          "given": "Lena",
+          "family": "Rowan",
+          "affiliations": [
+            1
+          ],
+          "email": "lena@example.org",
+          "corresponding": false
+        },
+        {
+          "given": "Mira",
+          "family": "River",
+          "affiliations": [
+            1,
+            2
+          ],
+          "email": "mira@example.org",
+          "corresponding": true
+        }
+      ],
+      "funding": [
+        {
+          "funder": "River Example Foundation",
+          "award": "DEMO-042",
+          "recipient": "Lena Rowan"
+        }
+      ]
+    },
+    "cover_letter": {
+      "title": "A Stopping Rule for Iterated Averages",
+      "article_type": "Research Article",
+      "correspondence_email": "mira@example.org"
+    },
+    "disclosure": {
+      "title": "A Stopping Rule for Iterated Averages",
+      "conflict_of_interest": "None"
+    },
+    "portal": {
+      "title": "A Stopping Rule for Iterated Averages",
+      "abstract": "We illustrate a stopping rule for repeated averaging using a synthetic sequence.",
+      "article_type": "Research Article",
+      "authors": [
+        {
+          "given": "Lena",
+          "family": "Rowan",
+          "affiliations": [
+            1
+          ],
+          "email": "lena@example.org",
+          "corresponding": false
+        },
+        {
+          "given": "Mira",
+          "family": "River",
+          "affiliations": [
+            1,
+            2
+          ],
+          "email": "mira@example.org",
+          "corresponding": true
+        }
+      ],
+      "correspondence_email": "mira@example.org",
+      "funding": [
+        {
+          "funder": "River Example Foundation",
+          "award": "DEMO-042",
+          "recipient": "Lena Rowan"
+        }
+      ]
+    }
+  },
+  "portal_files": [
+    {
+      "name": "manuscript.txt",
+      "role": "Manuscript"
+    },
+    {
+      "name": "cover-letter.txt",
+      "role": "Cover Letter"
+    },
+    {
+      "name": "disclosure.txt",
+      "role": "Disclosure Form"
+    }
+  ]
+}

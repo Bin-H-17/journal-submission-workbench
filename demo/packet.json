@@ -1,0 +1,79 @@
+{
+  "fields": {
+    "title": "A Stopping Rule for Iterated Averages",
+    "abstract": "We illustrate a stopping rule for repeated averaging using a synthetic sequence.",
+    "authors": [
+      {
+        "given": "Lena",
+        "family": "Rowan",
+        "affiliations": [
+          1
+        ],
+        "email": "lena@example.org",
+        "corresponding": false
+      },
+      {
+        "given": "Mira",
+        "family": "River",
+        "affiliations": [
+          1,
+          2
+        ],
+        "email": "mira@example.org",
+        "corresponding": true
+      }
+    ],
+    "correspondence_email": "mira@example.org",
+    "funding": [
+      {
+        "funder": "River Example Foundation",
+        "award": "DEMO-042",
+        "recipient": "Lena Rowan"
+      }
+    ],
+    "conflict_of_interest": "None",
+    "article_type": "Research Article"
+  },
+  "checks": {
+    "manuscript": [
+      "title",
+      "abstract",
+      "authors",
+      "funding"
+    ],
+    "cover_letter": [
+      "title",
+      "article_type",
+      "correspondence_email"
+    ],
+    "disclosure": [
+      "title",
+      "conflict_of_interest"
+    ],
+    "portal": [
+      "title",
+      "abstract",
+      "article_type",
+      "authors",
+      "correspondence_email",
+      "funding"
+    ]
+  },
+  "files": [
+    {
+      "path": "files/manuscript.txt",
+      "role": "Manuscript",
+      "sha256": "035f01adb1b6a4babdd79a985e8a7643341871287a25107794e7fe6a5dcef30a"
+    },
+    {
+      "path": "files/cover-letter.txt",
+      "role": "Cover Letter",
+      "sha256": "994dd24653777b2022d9a297ca93d4371c83f2eb9fa4560f929951dd5e9db45e"
+    },
+    {
+      "path": "files/disclosure.txt",
+      "role": "Disclosure Form",
+      "sha256": "4518734c666ead686bc5c43a47511e5fd24206982ca9f5e9c71abb576931c668"
+    }
+  ]
+}

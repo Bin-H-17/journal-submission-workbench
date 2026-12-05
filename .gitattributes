@@ -1,0 +1,2 @@
+# Preserve exact fixture bytes across Git checkout settings.
+demo/files/* text eol=lf

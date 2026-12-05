@@ -1,0 +1,3 @@
+A Stopping Rule for Iterated Averages
+This is a synthetic disclosure form for the offline demo.
+Conflicts of interest: None.
